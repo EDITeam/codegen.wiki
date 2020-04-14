@@ -1,5 +1,3 @@
-# codegen基本手册
-
 ## codegen使用
 1. 使用环境
 + jdk1.8+
